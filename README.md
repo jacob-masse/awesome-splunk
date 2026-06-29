@@ -46,6 +46,7 @@ Recommended Splunk Apps.
   - [SAI Documentation](https://docs.splunk.com/Documentation/InfraApp) - Splunk App for Infrastructure Documentation.
   - [SAI Install Guide](https://docs.splunk.com/Documentation/InfraApp/latest/Install/About)
 - [Miscellaneous Scripts for fixing issues with the Universal Forwarder](https://github.com/jimmyatSplunk/SplunkForwarderRepairKit) - This kit was compiled based on common issues with Splunk deployments and managing idiosyncrasies that tend to naturally occur.
+- [Flowtriq for Splunk](https://github.com/Flowtriq/flowtriq-splunk) - Splunk Technology Add-on (TA) for ingesting DDoS detection events from Flowtriq, with CIM-compatible field extractions and an overview dashboard.
 
 ### Premium Apps
 
